@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    font-family: 'Source Sans Pro', sans-serif; 
+}
+
+.fundo-topo{
+    display: flex ;
+    flex-direction: column;
+    align-items: center;
+}
+.topo{
+    display: flex;
+    position: fixed;
+    justify-content: center;
+    width: 100%;
+    background-color: #fff;
+}
+.topo-pousada{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    width: 1024px;
+    height: 45px;
+}
+.pousada-secreta{
+    text-decoration: none;
+    color: #404447;
+    font-size: 25px;
+}
+.secreta{
+    color: #a3bcd2;
+}
+.itens-menu{
+    text-decoration: none;
+    color: #5b5f60;
+    font-size: 20px;
+    margin-right: 15px;
+    display: flex;
+}
+.sessao-principal{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.box-bemvindo-principal{
+    display: flex;
+    justify-content: center;
+    background-image: url(/CSS-background/img/img-fundo.jpg);
+    background-size: cover;
+    width: 100%; 
+    height: 560px;
+} 
+.box-bemvindo{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff
+}
+.box-bemvindo-border{
+    border: 1px solid white;
+    border-radius: 2%;
+    background-color: rgb(15 165 138 / 61%);
+    padding: 42px;
+}
+.font-bv-titulo{
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 50px;
+}
+.font-bv-paragrafo{
+    text-align: center;
+    font-size: 24px;
+}
+.container-principal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+.container-bemvindo-principal{
+    text-align: center;
+}
+.container-titulo{
+    padding-bottom: 30px;
+    font-weight: 100;
+    color: #86847c;
+    font-size: 28px;
+}
+.container-paragrafo{
+    text-align: center;
+    line-height: 34px;
+    color: #86847c;
+}
+.container-img-quatos{
+    display: flex;
+    margin-top: 47px;
+    justify-content: center;
+}
+.tamanho-img-quarto{
+    width: 300px;
+}
+.titulo-foto{
+    display: flex;
+    justify-content: center;
+    color: black;
+    padding: 9px;
+}
+.foto-quarto{
+    padding: 10px;
+}
+.sublinhado-quarto{
+    text-decoration: none
+}
+.borda{
+    border-bottom: 2.5px solid rgb(15 165 138);
+    margin: 0 14px;
+    padding: 6px;
+
+}
+.sessao-rota{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+.titulo-rota{
+    margin-bottom: 30px;
+    font-weight: 100;
+    color: #86847c;
+    font-size: 28px;
+}
+.paragrafo-rota{ 
+    text-align: center;
+    color: #86847c;
+    margin-bottom:35px ;
+
+}
+.container-informacao-adicional{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 45px;
+}
+.sessao-sobre-pousada{
+    text-align: center;
+    color: #86847c;
+}
+.info-img{
+    width: 150px;
+    height: 150px;
+    
+}
+.titulo-info{
+    color: #86847c;
+    font-size: 20px;
+    font-weight: 700;
+}
+.paragrafo-info{
+    color: #86847c;
+}
+.titulo-sobre{
+    color: black;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.informacao-pousada{
+    width: calc(100% / 2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.info-principal-fts{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    max-width: 100%;
+    width: 1024px;
+    justify-content: space-between;
+}
+.texto-foto{
+    display: flex;
+    padding: 24px 0
+}
+.texto-em-coluna{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 283px;
+}
+.umdois{
+    display: flex;
+    justify-content: center 
+}
+.sessao-Rodape{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 100%;
+    height: 121px;
+    background-color: rgb(15 165 138);
+    margin-top: 50px;
+}
+.rodape-ctt{
+    font-size: 20px;
+    color: white;
+    width: 165px;
+}
+.rodape-loc{
+    display: flex;
+    align-items: center;
+    color: white;
+    width: 200px;
+
+}
+.icons{
+    position: relative;
+    right: 203px 
+}
+.celular{
+    display: flex;
+    align-items: center;
+    color: white; 
+}
+.img-celular{
+    position: relative;
+    right: 190px
+}
+.calend{
+    display: flex;
+    align-items: center;
+    width: 160px;
+}
+.img-calend{
+    position: relative;
+    right: 165px;
+}
+.calendario{
+    color: white;
+    text-decoration: none;
+}
+.rodape-tamanho{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 1200px;
+}
